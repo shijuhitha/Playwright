@@ -28,3 +28,12 @@ await page.locator("(//button[text()='Add to cart')[1]")  // using text
 //how to locatae the values inseated of index -- axes methord
 // Axes methord - Parent
 await page.locator("//input[@id='single-input-field']/parent::div")
+
+//axes methord - Child
+await page.locator('//div[@class="form-group"]//child::input[@id="single-input-field"]')
+
+//axes mothord -sibilings [first one is lablel and input so siblings]
+await page.locator("//label[text()='Enter Message']/following-sibling::input")
+
+//Axes methord ancestor
+await page.locator("//input[@id='single-input-field']/ancestor::div[@class='card']")
